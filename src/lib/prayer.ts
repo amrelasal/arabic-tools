@@ -1,4 +1,5 @@
 import { CalculationMethod, Coordinates, Madhab, PrayerTimes } from "adhan";
+import { toHijri } from "./hijri";
 
 export const METHODS: { key: string; label: string }[] = [
   { key: "egypt", label: "الهيئة المصرية العامة للمساحة" },
@@ -39,7 +40,10 @@ export function addDays(x: YMD, n: number): YMD {
 export function timesFor(lat: number, lon: number, ymd: YMD, method: string, madhab: string): DayTimes {
   // تستخدم المكتبة مكوّنات اليوم والشهر والسنة فقط، فننشئ التاريخ بها مباشرة
   const t = new PrayerTimes(new Coordinates(lat, lon), new Date(ymd.y, ymd.m - 1, ymd.d), params(method, madhab));
-  return { fajr: t.fajr, sunrise: t.sunrise, dhuhr: t.dhuhr, asr: t.asr, maghrib: t.maghrib, isha: t.isha };
+  // في طريقة أم القرى: العشاء بعد المغرب بـ 90 دقيقة، وتُزاد إلى 120 دقيقة في رمضان
+  let isha = t.isha;
+  if (method === "ummalqura" && toHijri(ymd.y, ymd.m, ymd.d).m === 9) isha = new Date(isha.getTime() + 30 * 60000);
+  return { fajr: t.fajr, sunrise: t.sunrise, dhuhr: t.dhuhr, asr: t.asr, maghrib: t.maghrib, isha };
 }
 
 export const fmtTime = (d: Date, tz: string, h12: boolean) =>
