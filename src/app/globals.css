@@ -124,3 +124,42 @@ label{display:block;font-size:.9rem;color:var(--muted);margin-bottom:2px}
   .catnav,.header,.footer,.crumbs{display:none!important}
 }
 .article li p{margin:.2rem 0}
+
+/* ركن المطبوعات: طباعة متدفقة */
+.noprint-note{color:var(--muted)}
+.cal-page{background:#fff;color:#1f2933;border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:12px}
+.cal-title{text-align:center;font-weight:800;font-size:1.3rem}
+.cal-sub{text-align:center;color:#52606d;margin-bottom:8px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);direction:rtl}
+.cal-hd{background:#e6f4f1;border:1px solid #cbd2d9;text-align:center;font-weight:700;padding:4px;font-size:.9rem}
+.cal-c{border:1px solid #cbd2d9;min-height:78px;padding:4px;position:relative}
+.cal-c .g{font-size:1.25rem;font-weight:700}
+.cal-c .h{position:absolute;bottom:3px;left:5px;font-size:.78rem;color:#52606d}
+.cal-c.we{background:#eef2f6}
+.cal-c.empty{background:#fafafa}
+.tt{width:100%;border-collapse:collapse;direction:rtl;background:#fff;color:#1f2933}
+.tt th,.tt td{border:1px solid #9aa5b1;padding:2px;text-align:center;height:44px}
+.tt th{background:#e6f4f1;font-size:.95rem}
+.tt input{width:100%;border:0;background:transparent;text-align:center;font:inherit;color:inherit;padding:2px}
+.tt-title{width:100%;border:0;text-align:center;font-size:1.4rem;font-weight:800;background:transparent;color:#1f2933;margin-bottom:6px}
+.hb{width:100%;border-collapse:collapse;direction:rtl;background:#fff;color:#1f2933;font-size:.78rem}
+.hb th,.hb td{border:1px solid #9aa5b1;text-align:center;padding:1px;height:26px;min-width:22px}
+.hb th.n,.hb td.n{text-align:right;padding:2px 6px;min-width:120px;font-size:.9rem}
+.hb thead th{background:#e6f4f1}
+.sum-box{background:var(--bg);border:1px dashed var(--brand);border-radius:12px;padding:12px;margin:10px 0}
+@media screen{.screen-hide{display:none}}
+@media print{
+  body.flow-print{background:#fff}
+  body.flow-print .header,body.flow-print .catnav,body.flow-print .footer,body.flow-print .crumbs,
+  body.flow-print h1,body.flow-print .lead,body.flow-print .guide,body.flow-print .article,
+  body.flow-print .related-box,body.flow-print .related,body.flow-print details,
+  body.flow-print main>section:not(.card),body.flow-print .noprint{display:none!important}
+  body.flow-print .card{border:0!important;padding:0!important;margin:0!important;background:#fff!important;box-shadow:none}
+  body.flow-print .container{max-width:none;padding:0}
+  .cal-page{break-after:page;page-break-after:always;border:0;margin:0;padding:0}
+  .cal-page:last-child{break-after:auto;page-break-after:auto}
+  body.print-one .cal-page:not(.is-current){display:none!important}
+  .cal-c{min-height:23mm}
+  .tt th,.tt td{height:15mm}
+  .hb th,.hb td{height:8mm}
+}
