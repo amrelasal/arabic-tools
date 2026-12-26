@@ -163,3 +163,27 @@ label{display:block;font-size:.9rem;color:var(--muted);margin-bottom:2px}
   .tt th,.tt td{height:15mm}
   .hb th,.hb td{height:8mm}
 }
+/* أدوات الصور */
+.file{width:100%;padding:9px 10px;border:1px dashed var(--brand);border-radius:8px;background:var(--bg);color:var(--text);font:inherit}
+.file::file-selector-button{font:inherit;border:1px solid var(--brand);background:var(--card);color:var(--brand);border-radius:6px;padding:4px 10px;margin-inline-end:10px;cursor:pointer}
+.range{width:100%;accent-color:var(--brand)}
+.warn{color:#b45309;margin-top:8px}
+@media (prefers-color-scheme:dark){.warn{color:#fbbf24}}
+.img-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.img-actions .btn{margin:0}
+.img-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.img-item{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.img-item-head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline}
+.img-item-name{font-weight:600;overflow-wrap:anywhere}
+.img-meta{color:var(--muted);font-size:.88rem}
+.img-canvas{display:block;max-width:100%;height:auto;margin:0 auto;border:1px solid var(--line);border-radius:10px;background:#fff;touch-action:manipulation}
+.img-canvas:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.img-preview{text-align:center;margin:10px 0}
+.palette-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-top:12px}
+.palette-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.palette-swatch{height:72px;border-bottom:1px solid var(--line)}
+.palette-body{padding:8px 10px;display:grid;gap:5px}
+.ltr{direction:ltr;unicode-bidi:embed;font-family:ui-monospace,Consolas,monospace}
+.copy-sm{padding:4px 10px;font-size:.8rem;margin:0}
+.picked-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.picked-swatch{width:56px;height:56px;border-radius:10px;border:1px solid var(--line);flex:0 0 auto}

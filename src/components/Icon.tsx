@@ -11,6 +11,7 @@ const P: Record<string, React.ReactNode> = {
   search: (<><circle cx="11" cy="11" r="6" /><path d="M20 20l-4-4" /></>),
   cal: (<><rect x="4" y="5" width="16" height="15" rx="2" /><path d="M4 10h16M9 3v4M15 3v4" /></>),
   shield: <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3zM9 12l2 2 4-4" />,
+  image: (<><rect x="3" y="4" width="18" height="16" rx="2" /><circle cx="8.5" cy="9.5" r="1.5" /><path d="M21 15l-5-5L5 20" /></>),
 };
 
 export default function Icon({ name, size = 20 }: { name: string; size?: number }) {

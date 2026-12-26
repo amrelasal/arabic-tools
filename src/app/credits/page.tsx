@@ -15,6 +15,7 @@ export default function Page() {
         <li><b>libtashkeel</b> (ترخيص MIT/Apache-2.0) ونماذج <b>Hareef</b> (ترخيص MIT): تعمل عليهما أداة إضافة التشكيل داخل متصفحك. المشروع: github.com/mush42/libtashkeel</li>
         <li><b>Adhan</b> (ترخيص MIT): مكتبة حساب مواقيت الصلاة المستخدمة في أداتي المواقيت والإمساكية. المشروع: github.com/batoulapps/adhan-js</li>
         <li><b>node-qrcode</b> (ترخيص MIT): لتوليد رمز QR في أداة QR.</li>
+        <li><b>JSZip</b> (ترخيص MIT): لإنشاء ملفات ZIP في أداتي ضغط الصور وتقسيمها، باختيار خيار MIT من ترخيصه المزدوج. المشروع: github.com/Stuk/jszip</li>
         <li><b>marked</b> (ترخيص MIT): لعرض نصوص المقالات.</li>
         <li><b>Next.js</b> و<b>React</b> (ترخيص MIT): لبناء الموقع.</li>
       </ul>

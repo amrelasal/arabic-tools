@@ -21,6 +21,15 @@ export const categories: Category[] = [
     ],
   },
   {
+    slug: "images", name: "أدوات الصور", icon: "image",
+    intro: "أدوات للصور تعمل داخل متصفحك: اضغط الصور وحوّلها، قسّم صورة إلى شبكة للنشر، واستخرج لوحة ألوان منها، دون رفع ملفاتك إلى أي خادم.",
+    tools: [
+      { slug: "image-compressor", title: "ضغط وتحويل الصور", desc: "WebP أو JPEG أو PNG مع تصغير الأبعاد وتنزيل ZIP" },
+      { slug: "image-splitter", title: "تقسيم الصورة لشبكة إنستغرام", desc: "شبكة 1:1 أو 3:4 مع معاينة وخطوط وتنزيل ZIP" },
+      { slug: "color-extractor", title: "استخراج الألوان من الصورة", desc: "لوحة 5 إلى 8 ألوان مع HEX وRGB وبطاقة PNG" },
+    ],
+  },
+  {
     slug: "calculators", name: "الحاسبات", icon: "calc",
     intro: "حاسبات سريعة لأشهر الحسابات اليومية والدراسية: النسب المئوية والخصومات، والعمر والفرق بين تاريخين، والمعدل التراكمي، ونسبة الدرجات.",
     tools: [
@@ -128,6 +137,9 @@ export const relatedMap: Record<string, string[]> = {
   "password-generator": ["qr-code", "base64-tool"],
   "time-difference": ["prayer-times", "age-calculator"],
   "base64-tool": ["qr-code", "password-generator"],
+  "image-compressor": ["image-splitter", "color-extractor"],
+  "image-splitter": ["image-compressor", "color-extractor"],
+  "color-extractor": ["image-compressor", "image-splitter"],
 };
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com";
